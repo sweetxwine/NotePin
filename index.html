@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data: https://i.pinimg.com; connect-src 'self' https://widgets.pinterest.com; style-src 'self' 'unsafe-inline'; form-action 'self'; base-uri 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#ece6f5">
+  <meta name="description" content="A vision board, journal and goal planner in one place.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="NotePin">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon-180.png">
+  <link rel="preload" href="./fonts/young-serif.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="./fonts/dm-sans.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./photos.css">
+  <link rel="stylesheet" href="./studio.css">
+  <title>NotePin</title>
+</head>
+<body>
+  <div id="app"></div>
+  <div id="toasts" role="status" aria-live="polite"></div>
+  <noscript>NotePin needs JavaScript to run.</noscript>
+  <script src="./store.js" defer></script>
+  <script src="./pinterest.js" defer></script>
+  <script src="./app.js" defer></script>
+  <script src="./experience.js" defer></script>
+</body>
+</html>

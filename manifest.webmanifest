@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "NotePin",
+  "short_name": "NotePin",
+  "description": "A vision board, journal and goal planner in one place.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ece6f5",
+  "theme_color": "#ece6f5",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

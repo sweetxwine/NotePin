@@ -1,0 +1,55 @@
+/* Pictures: pins, board covers, polaroids, journal photos. */
+img.lost{visibility:hidden}
+.masonry{display:flex;gap:12px;align-items:flex-start}
+.masonry>div{flex:1;min-width:0;display:grid;gap:16px}
+.pin{display:grid;gap:7px;width:100%;padding:0;border:0;background:none;text-align:left}
+.pin-image{position:relative;display:block;overflow:hidden;border-radius:16px;width:100%}
+.pin-image img{display:block;width:100%;height:100%;object-fit:cover}
+.pin-title{font-size:15px;font-weight:600;line-height:1.3;padding-inline:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pin-note{font-size:14px;line-height:1.4;color:var(--quiet);padding-inline:3px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.pin-text{padding:16px 13px;border-radius:16px;background:var(--note);color:var(--note-ink)}
+.pin-text .pin-note{color:inherit}
+.pin-save{position:absolute;right:8px;bottom:8px;width:38px;height:38px;border-radius:13px;display:grid;place-items:center;background:var(--paper);color:var(--accent)}
+.pin-save.is-saved{background:var(--accent);color:var(--on-accent)}
+.preview{border-radius:18px;overflow:hidden;display:grid;justify-items:center}
+.preview img{display:block;max-width:100%;width:auto;height:auto;max-height:46dvh}
+
+.boards{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:18px 14px}
+.shelf{display:flex;gap:13px;overflow-x:auto;margin-inline:-18px;padding:3px 18px 8px;scroll-snap-type:x proximity;scroll-padding:18px;scrollbar-width:none}
+.shelf::-webkit-scrollbar{display:none}
+.shelf .board{flex:0 0 158px;scroll-snap-align:start}
+.board{display:grid;align-content:start;min-width:0;color:inherit;text-decoration:none}
+.board strong{margin-top:8px;line-height:1.3}
+.cover{display:grid;gap:3px;height:150px;border-radius:18px;overflow:hidden;background:var(--tone)}
+.cover>span{min-width:0;min-height:0;overflow:hidden}
+.cover img{display:block;width:100%;height:100%;object-fit:cover}
+.cover-2{grid-template-columns:1.5fr 1fr}
+.cover-3{grid-template:1fr 1fr/1.6fr 1fr}
+.cover-3>span:first-child{grid-row:1/3}
+.cover-empty{display:grid;place-items:center;color:var(--tone-ink)}
+.cover-empty .icon{width:36px;height:36px;stroke-width:1.4}
+
+/* The one flourish: a taped print */
+.polaroid{position:relative;display:block;padding:9px 9px 6px;border:0;border-radius:3px;background:#fffefb;color:#3b2c55;text-decoration:none;text-align:center;transform:rotate(3deg);box-shadow:0 1px 1px #2a1b4526,0 12px 24px -10px #2a1b4566}
+.polaroid-pic{display:block;aspect-ratio:1/1.08;overflow:hidden;background:#e6dcf0}
+.polaroid-pic img{display:block;width:100%;height:100%;object-fit:cover}
+.polaroid .hand{display:block;padding:7px 2px 3px;color:inherit;font-size:15px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tape{position:absolute;z-index:1;left:50%;top:-11px;width:74px;height:23px;margin-left:-37px;transform:rotate(-4deg);background:repeating-linear-gradient(90deg,#0000 0 7px,#ffffff59 7px 10px),var(--tape);opacity:.88;clip-path:polygon(0 0,3% 20%,0 40%,3% 60%,0 80%,3% 100%,97% 100%,100% 80%,97% 60%,100% 40%,97% 20%,100% 0)}
+
+.strip{display:flex;flex-wrap:wrap;gap:9px}
+.strip-item{display:inline-flex;align-items:center;gap:10px;max-width:100%;min-height:48px;padding:5px 14px 5px 5px;border:0;border-radius:14px;background:var(--soft);color:inherit;text-align:left;text-decoration:none;font-size:15px;line-height:1.25}
+.strip-item>span:only-child{padding-left:9px}
+.strip-pic{flex:none;width:46px;height:46px;border-radius:10px;overflow:hidden}
+.strip-pic img{width:100%;height:100%;object-fit:cover;display:block}
+.strip-wrap{display:inline-flex;align-items:center;max-width:100%}
+.strip-x{width:44px;height:44px;padding:0;border:0;background:none;color:var(--quiet);display:grid;place-items:center}
+.strip-x .icon{width:18px;height:18px}
+.photo-row{display:flex;flex-wrap:wrap;gap:10px}
+.photo-row:empty{display:none}
+.photo-row>span{position:relative;width:92px;height:92px}
+.photo-row img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.photo-row .strip-x{position:absolute;right:-6px;top:-6px}
+.photo-row .strip-x .icon{width:26px;height:26px;padding:4px;border-radius:9px;background:var(--ink);color:var(--paper)}
+.photos{columns:2;column-gap:10px}
+.photos img{display:block;width:100%;border-radius:14px;margin-bottom:10px}
+.photos img:only-child{column-span:all}

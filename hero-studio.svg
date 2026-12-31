@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 330" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <pattern id="grid" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M17 0H0V17" fill="none" stroke="#a987a5" stroke-width="1" opacity=".48"/></pattern>
+ <pattern id="checks" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M0 0h13v13H0zM13 13h13v13H13z" fill="#9c7eae" opacity=".55"/></pattern>
+ <g id="flower"><g fill="#f9e9db" stroke="#775274" stroke-width="1.7">
+ <ellipse cy="-20" rx="9" ry="20"/><ellipse cy="-20" rx="9" ry="20" transform="rotate(60)"/><ellipse cy="-20" rx="9" ry="20" transform="rotate(120)"/><ellipse cy="-20" rx="9" ry="20" transform="rotate(180)"/><ellipse cy="-20" rx="9" ry="20" transform="rotate(240)"/><ellipse cy="-20" rx="9" ry="20" transform="rotate(300)"/>
+ </g><circle r="10" fill="#c88d70" stroke="#775274" stroke-width="2"/><circle r="4" fill="#f4c797"/></g>
+</defs>
+<rect width="440" height="330" fill="#e2d5ec"/>
+<path d="M0 0h210v330H0z" fill="url(#grid)"/>
+<g transform="rotate(-9 108 142)"><rect x="30" y="38" width="159" height="211" rx="5" fill="#c6abc9"/><rect x="26" y="32" width="159" height="211" rx="5" fill="#f6e6d7"/><rect x="36" y="43" width="139" height="166" fill="#d9b49c"/><circle cx="136" cy="79" r="24" fill="#f6ddaf"/><path d="M36 164q33-49 69-21t70-21v87H36z" fill="#a385a2"/><path d="M36 185q43-35 82-13t57-8v45H36z" fill="#725c80"/><path d="M67 225h77" stroke="#b996a0" stroke-width="3" stroke-linecap="round"/></g>
+<g transform="rotate(8 314 155)"><rect x="222" y="32" width="178" height="240" rx="7" fill="#bba1c0"/><rect x="217" y="26" width="178" height="240" rx="7" fill="#f3d6bf"/><rect x="225" y="34" width="162" height="224" rx="3" fill="#f8e5d4"/>
+ <path d="M304 188q-12-53-42-99M305 188q15-65 38-118M302 188q-3-57 6-129M306 188q23-30 52-49" fill="none" stroke="#677b65" stroke-width="3" stroke-linecap="round"/>
+ <g fill="#94a48b" stroke="#677b65" stroke-width="1.5"><path d="M286 143q-35-4-37-27 27 2 37 27z"/><path d="M319 137q5-32 30-38-4 24-30 38z"/><path d="M305 116q-17-16-15-34 19 10 15 34z"/><path d="M326 161q14-23 35-23-7 18-35 23z"/></g>
+ <use href="#flower" transform="translate(260 86) scale(.72)"/><use href="#flower" transform="translate(343 68) scale(.78)"/><use href="#flower" transform="translate(309 56) scale(.63)"/><use href="#flower" transform="translate(360 137) scale(.52)"/>
+ <path d="M285 176h39l-4 13q-1 8 8 18 11 13 6 32h-58q-6-20 6-32 9-10 8-18z" fill="#bb846f" stroke="#895d60" stroke-width="2"/>
+ <path d="M284 217h43m-46 9h50m-50 9h50" stroke="#e1ad91" stroke-width="2"/>
+</g>
+<g transform="rotate(-6 170 267)"><rect x="102" y="245" width="130" height="53" rx="4" fill="#f9eee2"/><rect x="109" y="252" width="116" height="39" fill="url(#checks)"/></g>
+<g fill="#79578d"><path d="m199 15 3 9 10 3-10 3-3 9-3-9-10-3 10-3z"/><path d="m408 189 2 7 8 2-8 2-2 8-2-8-8-2 8-2z"/></g>
+</svg>
